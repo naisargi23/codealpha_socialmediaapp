@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account — Lumina Social</title>
+  <meta name="description" content="Join Lumina Social. Create your account and start connecting.">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="auth-page">
+    <div class="auth-card" style="max-width:480px">
+      <div class="auth-logo">
+        <div class="logo-icon">✨</div>
+        <h1>Lumina</h1>
+      </div>
+
+      <p class="auth-subtitle" style="text-align:center">Create your account and start connecting.</p>
+
+      <div id="register-error" class="auth-error" role="alert"></div>
+
+      <form id="register-form" class="auth-form" novalidate>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+          <div class="form-group">
+            <label class="form-label" for="name">Full Name <span style="color:#DC2626">*</span></label>
+            <input class="form-input" type="text" id="name" name="name"
+              placeholder="Alice Chen" autocomplete="name" required maxlength="80">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="username">Username <span style="color:#DC2626">*</span></label>
+            <input class="form-input" type="text" id="username" name="username"
+              placeholder="alicechen" autocomplete="username" required maxlength="30">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="email">Email Address <span style="color:#DC2626">*</span></label>
+          <input class="form-input" type="email" id="email" name="email"
+            placeholder="you@example.com" autocomplete="email" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="password">Password <span style="color:#DC2626">*</span></label>
+          <input class="form-input" type="password" id="password" name="password"
+            placeholder="At least 6 characters" autocomplete="new-password" required minlength="6">
+          <span class="form-hint">Minimum 6 characters</span>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="bio">Bio <span style="color:var(--text-muted);font-weight:400">(optional)</span></label>
+          <textarea class="form-textarea" id="bio" name="bio"
+            placeholder="Tell us a bit about yourself…" rows="2" maxlength="200" style="min-height:64px"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="avatarUrl">Avatar URL <span style="color:var(--text-muted);font-weight:400">(optional)</span></label>
+          <input class="form-input" type="url" id="avatarUrl" name="avatarUrl"
+            placeholder="https://example.com/photo.jpg">
+        </div>
+
+        <button class="btn btn-primary btn-lg btn-full" type="submit" id="register-submit">
+          Create Account
+        </button>
+      </form>
+
+      <div class="auth-switch">
+        Already have an account? <a href="/login.html">Sign in →</a>
+      </div>
+    </div>
+  </div>
+
+  <script type="module">
+    import { initRegisterPage } from '/js/auth.js';
+    initRegisterPage();
+  </script>
+</body>
+</html>

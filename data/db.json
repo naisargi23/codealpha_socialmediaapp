@@ -1,0 +1,241 @@
+{
+  "users": [
+    {
+      "id": "5c056d5d-ca21-41d1-b294-c6bcfac5f26f",
+      "name": "Alice Chen",
+      "username": "alicechen",
+      "email": "alice@lumina.social",
+      "passwordHash": "$2a$10$EzNLNHsiuolefvsl1VmBeeYylGTc3j.zAz.EKd7IHBKFvWlKGN5W2",
+      "bio": "✨ Photographer & coffee enthusiast. Capturing moments, one frame at a time.",
+      "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=alice",
+      "createdAt": "2026-06-04T12:31:47.799Z"
+    },
+    {
+      "id": "1fdfd910-cd4a-4727-a4d3-ace953a0edd0",
+      "name": "Bob Rivera",
+      "username": "bobrivera",
+      "email": "bob@lumina.social",
+      "passwordHash": "$2a$10$u.BRYztqMDOxZ5IK39w/Peulru2oNJGiKpuRH.1ldlss0AasB1/Xq",
+      "bio": "🌍 Traveler. Full-stack dev. Making things on the internet.",
+      "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=bob",
+      "createdAt": "2026-06-09T12:31:47.909Z"
+    },
+    {
+      "id": "c988cfee-7035-454d-8d44-a2736564ddb7",
+      "name": "Carol Kim",
+      "username": "carolkim",
+      "email": "carol@lumina.social",
+      "passwordHash": "$2a$10$4nYwk6otaWd41VJciJHNjerGRBUOtbxzmwGfVyoTICUnXmETQUqlC",
+      "bio": "🎨 Designer & illustrator. Turning ideas into visual stories.",
+      "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=carol",
+      "createdAt": "2026-06-14T12:31:48.054Z"
+    },
+    {
+      "id": "d644dbb1-6026-43f1-aeba-060ce24fd1e5",
+      "name": "Dave Park",
+      "username": "davepark",
+      "email": "dave@lumina.social",
+      "passwordHash": "$2a$10$x840QZV8mxkaKT5usHjZIOaxUQZvxqzvC.sKHVeClNT9mvfN35CNG",
+      "bio": "🎸 Musician & tech lover. Building the future one commit at a time.",
+      "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=dave",
+      "createdAt": "2026-06-19T12:31:48.213Z"
+    },
+    {
+      "id": "bc98cea8-dc2a-4673-b915-4b56b90ac033",
+      "name": "naisargi",
+      "username": "naisargi",
+      "email": "naisargi@gmail.com",
+      "passwordHash": "$2a$10$I96v140VsoIxjRYiT2P74uQ4fxuDvO9zAG9qCiSZ003hvadSrwiqu",
+      "bio": "hellooo",
+      "avatarUrl": "",
+      "createdAt": "2026-07-04T12:38:00.587Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "c89416d3-47f9-4b7e-adc8-50b00ee61e10",
+      "userId": "5c056d5d-ca21-41d1-b294-c6bcfac5f26f",
+      "content": "Golden hour hits different when you're up in the mountains. 🏔️ Sometimes you just have to unplug and breathe.",
+      "imageUrl": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80",
+      "createdAt": "2026-07-04T10:31:48.213Z"
+    },
+    {
+      "id": "6603f534-ecb7-42ba-84b7-9205224e8a97",
+      "userId": "1fdfd910-cd4a-4727-a4d3-ace953a0edd0",
+      "content": "Just shipped a new feature at work. Refactored the entire auth flow using JWT — cleaner, faster, and finally no more session headaches. Dev life 🚀",
+      "imageUrl": "",
+      "createdAt": "2026-07-04T07:31:48.214Z"
+    },
+    {
+      "id": "8c601771-f7dd-4bd2-8847-082365345689",
+      "userId": "c988cfee-7035-454d-8d44-a2736564ddb7",
+      "content": "New illustration series dropping next week! Here's a sneak peek of the color palette I've been obsessing over. Warm terracotta + deep indigo = 🔥",
+      "imageUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
+      "createdAt": "2026-07-04T04:31:48.214Z"
+    },
+    {
+      "id": "72f496b0-617d-45e2-b19c-30dbbb5a0aa9",
+      "userId": "d644dbb1-6026-43f1-aeba-060ce24fd1e5",
+      "content": "Morning coffee + coding session. Working on a side project that I'm genuinely excited about for the first time in a while ☕",
+      "imageUrl": "https://images.unsplash.com/photo-1498804103079-a6351b050096?w=800&q=80",
+      "createdAt": "2026-07-04T00:31:48.214Z"
+    },
+    {
+      "id": "8b07ae69-4a58-4da2-b2b5-d1e5978dd345",
+      "userId": "5c056d5d-ca21-41d1-b294-c6bcfac5f26f",
+      "content": "Reminder: your creative output doesn't define your worth. Rest is productive. Take the walk. Make the tea. Come back fresh. 💛",
+      "imageUrl": "",
+      "createdAt": "2026-07-03T12:31:48.214Z"
+    },
+    {
+      "id": "6c1dad78-f0f9-40e2-af29-422feb823da2",
+      "userId": "1fdfd910-cd4a-4727-a4d3-ace953a0edd0",
+      "content": "Hot take: the best software is the software nobody notices. Good UX means no friction. No friction means no friction. Users shouldn't have to think.",
+      "imageUrl": "",
+      "createdAt": "2026-07-03T00:31:48.214Z"
+    },
+    {
+      "id": "6855afad-f255-49b2-ab64-6fffee3156e7",
+      "userId": "5c056d5d-ca21-41d1-b294-c6bcfac5f26f",
+      "content": "hello guys",
+      "imageUrl": "",
+      "createdAt": "2026-07-04T12:37:22.293Z"
+    },
+    {
+      "id": "a9f82fb8-5268-4ec3-9b23-99f235c71e95",
+      "userId": "bc98cea8-dc2a-4673-b915-4b56b90ac033",
+      "content": "how are you guysss??",
+      "imageUrl": "",
+      "createdAt": "2026-07-04T13:06:24.005Z"
+    },
+    {
+      "id": "b8463586-dbd5-4212-9473-690db9d31dd8",
+      "userId": "5c056d5d-ca21-41d1-b294-c6bcfac5f26f",
+      "content": "hello everyoneeee!!!!",
+      "imageUrl": "",
+      "createdAt": "2026-07-04T13:08:38.612Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "920b8e19-130b-4a7c-9980-a1ac774d67eb",
+      "postId": "6855afad-f255-49b2-ab64-6fffee3156e7",
+      "userId": "bc98cea8-dc2a-4673-b915-4b56b90ac033",
+      "content": "hyyyy",
+      "createdAt": "2026-07-04T13:06:39.782Z"
+    },
+    {
+      "id": "21cae71c-689a-4277-ba9d-87cf9ce11e20",
+      "postId": "c89416d3-47f9-4b7e-adc8-50b00ee61e10",
+      "userId": "bc98cea8-dc2a-4673-b915-4b56b90ac033",
+      "content": "nice pic!!!",
+      "createdAt": "2026-07-04T13:06:57.619Z"
+    }
+  ],
+  "likes": [
+    {
+      "id": "1767198a-0ef8-471e-b907-24519572acb6",
+      "postId": "6855afad-f255-49b2-ab64-6fffee3156e7",
+      "userId": "bc98cea8-dc2a-4673-b915-4b56b90ac033",
+      "createdAt": "2026-07-04T13:06:33.006Z"
+    },
+    {
+      "id": "bdfcb00c-db27-467e-85a4-c5c76d556685",
+      "postId": "c89416d3-47f9-4b7e-adc8-50b00ee61e10",
+      "userId": "bc98cea8-dc2a-4673-b915-4b56b90ac033",
+      "createdAt": "2026-07-04T13:06:44.520Z"
+    },
+    {
+      "id": "10629d41-005c-43b7-bc42-5f3a8064bdb3",
+      "postId": "a9f82fb8-5268-4ec3-9b23-99f235c71e95",
+      "userId": "bc98cea8-dc2a-4673-b915-4b56b90ac033",
+      "createdAt": "2026-07-04T13:07:07.063Z"
+    },
+    {
+      "id": "2283f9bb-5371-477b-bf3f-95c0aa166d0a",
+      "postId": "6855afad-f255-49b2-ab64-6fffee3156e7",
+      "userId": "5c056d5d-ca21-41d1-b294-c6bcfac5f26f",
+      "createdAt": "2026-07-04T13:07:54.827Z"
+    },
+    {
+      "id": "f1aab494-5e29-489b-8d19-7569da20e473",
+      "postId": "a9f82fb8-5268-4ec3-9b23-99f235c71e95",
+      "userId": "5c056d5d-ca21-41d1-b294-c6bcfac5f26f",
+      "createdAt": "2026-07-04T13:08:00.237Z"
+    },
+    {
+      "id": "796f2781-f380-4023-acfc-17e51098f465",
+      "postId": "b8463586-dbd5-4212-9473-690db9d31dd8",
+      "userId": "5c056d5d-ca21-41d1-b294-c6bcfac5f26f",
+      "createdAt": "2026-07-04T13:08:42.740Z"
+    },
+    {
+      "id": "2b76d8e4-2ecd-4768-b97c-79499d134ca0",
+      "postId": "c89416d3-47f9-4b7e-adc8-50b00ee61e10",
+      "userId": "5c056d5d-ca21-41d1-b294-c6bcfac5f26f",
+      "createdAt": "2026-07-04T13:08:49.365Z"
+    },
+    {
+      "id": "cdd7bafb-328a-4209-a062-1fcae4c0e6e9",
+      "postId": "8b07ae69-4a58-4da2-b2b5-d1e5978dd345",
+      "userId": "5c056d5d-ca21-41d1-b294-c6bcfac5f26f",
+      "createdAt": "2026-07-04T13:08:52.185Z"
+    }
+  ],
+  "follows": [
+    {
+      "id": "0d582c3c-ffde-4a1a-ac5b-e468e231911e",
+      "followerId": "5c056d5d-ca21-41d1-b294-c6bcfac5f26f",
+      "followingId": "1fdfd910-cd4a-4727-a4d3-ace953a0edd0",
+      "createdAt": "2026-07-04T12:31:48.214Z"
+    },
+    {
+      "id": "538853b6-db30-45c5-a7ca-5013af84b85d",
+      "followerId": "5c056d5d-ca21-41d1-b294-c6bcfac5f26f",
+      "followingId": "c988cfee-7035-454d-8d44-a2736564ddb7",
+      "createdAt": "2026-07-04T12:31:48.214Z"
+    },
+    {
+      "id": "de2e6408-b56e-4e38-a73c-1e98289c1553",
+      "followerId": "1fdfd910-cd4a-4727-a4d3-ace953a0edd0",
+      "followingId": "5c056d5d-ca21-41d1-b294-c6bcfac5f26f",
+      "createdAt": "2026-07-04T12:31:48.214Z"
+    },
+    {
+      "id": "feb96351-bdf3-446a-94e8-e5b88d2bec80",
+      "followerId": "1fdfd910-cd4a-4727-a4d3-ace953a0edd0",
+      "followingId": "d644dbb1-6026-43f1-aeba-060ce24fd1e5",
+      "createdAt": "2026-07-04T12:31:48.214Z"
+    },
+    {
+      "id": "7fb0576d-6e5c-4859-8bae-e4616e9e7c30",
+      "followerId": "c988cfee-7035-454d-8d44-a2736564ddb7",
+      "followingId": "5c056d5d-ca21-41d1-b294-c6bcfac5f26f",
+      "createdAt": "2026-07-04T12:31:48.214Z"
+    },
+    {
+      "id": "511b0a66-aac9-4c7b-8e76-aa070bf5d19a",
+      "followerId": "d644dbb1-6026-43f1-aeba-060ce24fd1e5",
+      "followingId": "1fdfd910-cd4a-4727-a4d3-ace953a0edd0",
+      "createdAt": "2026-07-04T12:31:48.214Z"
+    },
+    {
+      "id": "25b9622c-cf45-42da-8390-a8376d741c34",
+      "followerId": "d644dbb1-6026-43f1-aeba-060ce24fd1e5",
+      "followingId": "c988cfee-7035-454d-8d44-a2736564ddb7",
+      "createdAt": "2026-07-04T12:31:48.214Z"
+    },
+    {
+      "id": "35cf7321-8bce-4ab3-ac12-5c0a6784557f",
+      "followerId": "bc98cea8-dc2a-4673-b915-4b56b90ac033",
+      "followingId": "5c056d5d-ca21-41d1-b294-c6bcfac5f26f",
+      "createdAt": "2026-07-04T12:38:21.774Z"
+    },
+    {
+      "id": "6132d535-789c-4bc1-9751-11c36e653004",
+      "followerId": "5c056d5d-ca21-41d1-b294-c6bcfac5f26f",
+      "followingId": "bc98cea8-dc2a-4673-b915-4b56b90ac033",
+      "createdAt": "2026-07-04T13:08:17.288Z"
+    }
+  ]
+}
